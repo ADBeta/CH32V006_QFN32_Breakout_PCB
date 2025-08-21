@@ -58,7 +58,40 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "hole_clearance|111390000|60207000|108ad777-c92a-44a4-be67-0744e4f53b11|6ca529d9-96cb-475a-8d1f-7c6ae2ef8c33",
+          ""
+        ],
+        [
+          "hole_clearance|111390000|60207000|108ad777-c92a-44a4-be67-0744e4f53b11|c9d8fa88-39ee-45dc-8452-527e0461d4fb",
+          ""
+        ],
+        [
+          "hole_clearance|111590000|60207000|108ad777-c92a-44a4-be67-0744e4f53b11|a293f34e-afcb-462e-b113-71a4a4535f74",
+          ""
+        ],
+        [
+          "hole_clearance|111590000|60207000|108ad777-c92a-44a4-be67-0744e4f53b11|fa8b5dad-9bd4-47b7-9b02-5eb9aa2bc040",
+          ""
+        ],
+        [
+          "hole_clearance|116990000|60207000|9c2f3807-2cbe-4dcb-86d1-a18080513689|9ab94c4d-2380-48e5-982a-3650b99c2555",
+          ""
+        ],
+        [
+          "hole_clearance|116990000|60207000|9c2f3807-2cbe-4dcb-86d1-a18080513689|f144bd74-ae2e-486b-930f-633a44e6e456",
+          ""
+        ],
+        [
+          "hole_clearance|117190000|60207000|9c2f3807-2cbe-4dcb-86d1-a18080513689|2fc0e4ff-cedd-48a7-a209-247216617073",
+          ""
+        ],
+        [
+          "hole_clearance|117190000|60207000|9c2f3807-2cbe-4dcb-86d1-a18080513689|eb503c8b-e47b-4daa-92dc-c539e9d931bc",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -125,7 +158,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.25,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
